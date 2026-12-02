@@ -40,19 +40,28 @@
 Make sure **Node.js (v18 or higher)** is installed on your machine or VPS.
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/afh21-21/Mr_Wolf_Bot_V2.0.git](https://github.com/afh21-21/Mr_Wolf_Bot_V2.0.git)
-   cd Mr_Wolf_Bot_V2.0
-Install dependencies:
+```bash
+git clone https://github.com/afh21-21/Mr_Wolf_Bot_V2.0.git
+cd Mr_Wolf_Bot_V2.0
+```
 
-Bash
+2. **Install dependencies:**
+```bash
 npm install
-Start the bot:
+```
 
-Bash
+3. **Start the bot:**
+```bash
 npm start
+```
+
+---
 
 ## 💡 Archive Note
-This repository serves as a historical snapshot of v2.0 before migrating to the modern WolfieMD v4 architecture.
+> *This repository serves as a historical snapshot of v2.0 before migrating to the modern WolfieMD v4 architecture.*
 
-Crafted with ❤️ by Afh21-21
+---
+
+<p align="center">
+  Crafted with ❤️ by <a href="https://github.com/afh21-21">Afh21</a>
+</p>
