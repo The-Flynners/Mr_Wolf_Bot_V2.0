@@ -51,7 +51,8 @@ Start the bot:
 
 Bash
 npm start
-💡 Archive Note
+
+## 💡 Archive Note
 This repository serves as a historical snapshot of v2.0 before migrating to the modern WolfieMD v4 architecture.
 
 Crafted with ❤️ by Afh21-21
